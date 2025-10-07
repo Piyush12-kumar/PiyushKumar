@@ -14,7 +14,6 @@ Dedicated and passionate Computer Science student at IIIT Guwahati with a strong
 
 **Bachelor of Technology (Computer Science and Engineering)**
 *Indian Institute of Information Technology, Guwahati (IIITG)* | **Aug 2023 - Present**
-**CGPA:** [Add Your CGPA Here]
 
 ---
 ## 🛠️ Technical Skills
