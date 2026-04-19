@@ -7,7 +7,7 @@
 
 > Computer Science Student at IIITG '27 | 📍 Guwahati, India
 
-Dedicated and passionate Computer Science student at IIIT Guwahati with a strong focus on backend development and building secure, scalable web applications. I have a proven ability to design and implement complex systems using the Spring ecosystem and modern cloud technologies like AWS and Docker. I am also an avid problem solver with a solid track record in competitive programming on LeetCode.
+Dedicated and passionate Computer Science student at IIIT Guwahati with a strong focus on **Deep Learning research** and **backend development**. Currently working on novel attention-based fusion mechanisms for semantic segmentation using Vision Transformers and CLIP. I also build secure, scalable web applications using the Spring ecosystem and modern cloud technologies. Avid problem solver with 1470+ rating on LeetCode.
 
 ---
 ## 🎓 Education
@@ -27,12 +27,19 @@ Dedicated and passionate Computer Science student at IIIT Guwahati with a strong
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 ### Frameworks & Libraries
+![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/-Spring%20Security-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![Spring JPA](https://img.shields.io/badge/-Spring%20JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/-Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Redux](https://img.shields.io/badge/-Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+
+### AI / ML
+![CLIP](https://img.shields.io/badge/-CLIP-412991?style=flat-square&logo=openai&logoColor=white)
+![Transformers](https://img.shields.io/badge/-Vision%20Transformers-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![MMSegmentation](https://img.shields.io/badge/-MMSegmentation-0078D4?style=flat-square&logo=data:image/svg+xml&logoColor=white)
+![CUDA](https://img.shields.io/badge/-CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
 
 ### Tools & Technologies
 ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
@@ -60,6 +67,18 @@ Dedicated and passionate Computer Science student at IIIT Guwahati with a strong
 
 ---
 ## 📂 Featured Projects
+
+### 🌿 [Enhanced Feature Fusion for Plant Semantic Segmentation](https://github.com/Piyush12-kumar/PlantSeg-Enhanced-Segmentation)
+*Deep Learning Research — Computer Vision*
+
+Designed novel cross-attention fusion mechanisms for Side Adapter Networks (SAN) to improve fine-grained plant segmentation across **116 classes**. Introduced learnable temperature (τ), gated attention, and feature difference terms with mathematical guarantees.
+
+**Tech Stack:** PyTorch, OpenAI CLIP (ViT-L/14), Swin Transformer, UPerNet, MMSegmentation, CUDA
+
+**Highlights:**
+- Formulated attention: `A = Softmax((QK^T/√d) · τ + β·D)` with gated output `F_out = F_SAN + α(G⊙O)`
+- Benchmarked **5 model variants** on V100/A100 GPUs with ablation studies
+- Additive Refinement variant guarantees ≥ baseline performance by design
 
 ### 🛍️ [E-Commerce Platform](https://github.com/Piyush12-kumar/E-Commerce-Web-Application)
 *Full-stack Web Application*
@@ -109,8 +128,9 @@ Developed a secure note-taking web application with comprehensive security featu
 ---
 ## 🎯 Current Goals
 
-- 🔍 Seeking challenging **internship opportunities** in Backend or Full-Stack Development.
-- 🌱 Deepening my expertise in **Microservices Architecture** and cloud-native technologies.
+- 🔬 Exploring **novel attention mechanisms** for dense prediction tasks in computer vision.
+- 🔍 Seeking challenging **internship opportunities** in ML/AI or Backend Development.
+- 🌱 Deepening my expertise in **Vision Transformers** and multi-modal learning.
 - 🏗️ Contributing to impactful **open-source projects**.
 - 📈 Pushing my competitive programming skills to the next level.
 
@@ -118,10 +138,10 @@ Developed a secure note-taking web application with comprehensive security featu
 ## 🤝 Open for Collaboration
 
 I'm always interested in collaborating on:
+- 🧠 **Computer Vision & Deep Learning Research**
 - 🚀 **Backend & Full-Stack Projects** (especially with Java/Spring)
 - 🔐 **Security-focused Applications**
 - ☁️ **Cloud & DevOps Projects**
-- 🏆 **Competitive Programming Contests**
 
 ---
 ## 💻 Coding Profiles
